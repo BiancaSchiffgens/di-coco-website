@@ -1,15 +1,15 @@
 ---
 order: 2
-title: "CXO Communication"
-slug: "cxo-communication"
+title: "CEO-Kommunikation"
+slug: "ceo-kommunikation"
 color: "violett"
-navLabel: "CXO Communication"
-pageTitle: "CXO Communication – LinkedIn für Führungskräfte | Di-CoCo"
+navLabel: "CEO-Kommunikation"
+pageTitle: "CEO-Kommunikation – LinkedIn für Führungskräfte | Di-CoCo"
 metaDescription: "LinkedIn-Strategien und Content für Führungskräfte und Geschäftsführer: Positionierung, Messaging und redaktionelle Begleitung, damit Ihre Stimme wirkt."
-ueberzeile: "CXO Communication"
+ueberzeile: "CEO-Kommunikation"
 heroHeadline: "Führungskräfte, die kommunizieren, führen anders."
 heroSubline: "Wer als Führungspersönlichkeit sichtbar ist, schafft Vertrauen im Markt, Orientierung im Team und Relevanz in der Branche. Di-CoCo entwickelt die strategische Grundlage dafür und bleibt dabei, bis es wirkt."
-ctaButtonLabel: "CXO Communication anfragen"
+ctaButtonLabel: "CEO-Kommunikation anfragen"
 referenz:
   zitat: "Bianca hat es geschafft, meine Werte und Ziele authentisch in den Beiträgen zu transportieren und eine nachhaltige Verbindung zu meiner Zielgruppe aufzubauen. Von der Skeptikerin zur überzeugten LinkedIn-Nutzerin."
   name: "H. Henkel"

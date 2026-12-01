@@ -74,4 +74,4 @@ Social Selling lohnt sich dort, wo Kaufentscheidungen auf Vertrauen und Fachwiss
 
 Social Selling als Teil eines Programms für das ganze Unternehmen → [Corporate Influencer Programme](/corporate-influencer-programme/)
 
-Wenn die Geschäftsführung selbst sichtbar werden soll → [CXO Communication](/cxo-communication/)
+Wenn die Geschäftsführung selbst sichtbar werden soll → [CEO-Kommunikation](/ceo-kommunikation/)

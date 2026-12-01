@@ -62,7 +62,7 @@ Antworten auf die häufigsten Fragen zu Dauer, Kosten, Aufwand und Voraussetzung
 
 ## Verwandte Themen
 
-Führungskräfte, die selbst sichtbar sind, verstärken die Wirkung eines Programms zusätzlich → [CXO Communication](/cxo-communication)
+Führungskräfte, die selbst sichtbar sind, verstärken die Wirkung eines Programms zusätzlich → [CEO-Kommunikation](/ceo-kommunikation)
 
 Damit dein Team das Programm eigenständig tragen kann → [Schulungen für Programmverantwortliche](/schulungen)
 

@@ -24,8 +24,9 @@ const EXAKT = {
   "/allgemeine-infos/agb": "/agb",
 
   // Leistungen
+  "/cxo-communication": "/ceo-kommunikation", // Seite hieß bis 12/2026 CXO Communication
   "/linkedin-programme": "/linkedin-account-management",
-  "/executive-coaching": "/cxo-communication",
+  "/executive-coaching": "/ceo-kommunikation",
   "/linkedin-pro-workshop": "/schulungen",
   "/warteliste-linkedin-pro-workshop": "/schulungen",
   "/6-linkedin-profil-hacks": "/schulungen",
@@ -46,11 +47,11 @@ const EXAKT = {
   "/blog/tag/corporate-influencer": "/corporate-influencer-programme",
   "/blog/tag/markenbotschafter": "/corporate-influencer-programme",
   "/blog/category/markenbotschafter": "/corporate-influencer-programme",
-  "/blog/ceo-kommunikation-warum-sie-fuer-den-erfolg-deines-unternehmens-entscheidend-ist": "/cxo-communication",
-  "/blog/die-cxo-angst-vor-der-linkedin-sichtbarkeit": "/cxo-communication",
-  "/blog/linkedin-strategien-fuer-fuehrungskraefte-so-baust-du-deine-digitale-praesenz-aus": "/cxo-communication",
-  "/blog/warum-thought-leadership-2025-unverzichtbar-ist": "/cxo-communication",
-  "/blog/tag/thought-leadership": "/cxo-communication",
+  "/blog/ceo-kommunikation-warum-sie-fuer-den-erfolg-deines-unternehmens-entscheidend-ist": "/ceo-kommunikation",
+  "/blog/die-cxo-angst-vor-der-linkedin-sichtbarkeit": "/ceo-kommunikation",
+  "/blog/linkedin-strategien-fuer-fuehrungskraefte-so-baust-du-deine-digitale-praesenz-aus": "/ceo-kommunikation",
+  "/blog/warum-thought-leadership-2025-unverzichtbar-ist": "/ceo-kommunikation",
+  "/blog/tag/thought-leadership": "/ceo-kommunikation",
   "/blog/content-formate-fuer-linkedin-welche-formate-du-2025-nutzen-solltest-um-sichtbar-und-relevant-zu-bleiben": "/linkedin-account-management",
   "/blog/content-strategien-fuer-linkedin-bewaehrte-praktiken-und-warum-erfahrungsberichte-entscheidend-sind": "/linkedin-account-management",
   "/blog/tag/linkedin": "/linkedin-account-management",
@@ -118,6 +119,7 @@ export function neuesZiel(pfad) {
 // Alle bekannten alten Pfade (aus dem Web-Archiv, Stand 10.11.2026).
 // Für jeden davon baut Astro eine eigene Weiterleitungsseite.
 export const ALTE_PFADE = [
+  "/cxo-communication",
   "/kontakt", "/contact", "/ueber-uns", "/about", "/home", "/links", "/sitemap", "/termine", "/verschenken",
   "/linkedin-programme", "/executive-coaching", "/linkedin-pro-workshop", "/warteliste-linkedin-pro-workshop",
   "/6-linkedin-profil-hacks", "/smartworkshop", "/struktur-workshop-selbstmanagement",

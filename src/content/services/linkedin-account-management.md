@@ -44,4 +44,4 @@ Unsere längsten Kundenbeziehungen im Account Management laufen seit fast fünf 
 
 ## Verwandte Themen
 
-Lieber selbst schreiben, mit strategischer Begleitung? → [CXO Communication](/cxo-communication)
+Lieber selbst schreiben, mit strategischer Begleitung? → [CEO-Kommunikation](/ceo-kommunikation)
