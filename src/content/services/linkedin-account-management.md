@@ -4,8 +4,8 @@ title: "LinkedIn Account Management"
 slug: "linkedin-account-management"
 color: "blau"
 navLabel: "LinkedIn Account Management"
-pageTitle: "LinkedIn Account Management für Unternehmen & Führungskräfte"
-metaDescription: "Strategisches LinkedIn Account Management für Führungspersönlichkeiten und Unternehmen. Redaktion, Community, Reporting. Alles aus einer Hand."
+pageTitle: "LinkedIn Management für Unternehmen & Führungskräfte"
+metaDescription: "LinkedIn Management für Führungskräfte und Unternehmen: Strategie, Redaktion, Community, Reporting. Wir führen deinen Account, du gibst die Richtung vor."
 ueberzeile: "LinkedIn Account Management"
 heroHeadline: "Sichtbarkeit auf LinkedIn. Ohne dass du dich täglich darum kümmern musst."
 heroSubline: "Di-CoCo übernimmt das vollständige strategische Management deines LinkedIn-Accounts. Für Führungspersönlichkeiten und Unternehmen, die sichtbar sein wollen, ohne LinkedIn zu ihrem Zweitjob zu machen."
@@ -20,9 +20,9 @@ ctaText: "Wenn LinkedIn für dich wichtig ist, du es aber nicht selbst umsetzen 
 
 Du weißt, dass LinkedIn für dein Geschäft wichtig ist. Du hast vielleicht schon mal angefangen: regelmäßig gepostet, Verbindungen aufgebaut, kommentiert. Und irgendwann ist es im Tagesgeschäft versunken. Das ist kein Versagen, das ist Realität.
 
-Di-CoCo übernimmt genau das: die Kontinuität. Strategie, Redaktion, Community und Reporting. Du gibst die Richtung vor, wir setzen sie um. Deine Stimme, unsere Struktur.
+Di-CoCo übernimmt genau das: die Kontinuität. Wir sind deine LinkedIn Account Manager für Strategie, Redaktion, Community und Reporting, und damit für deine ganze Kommunikation auf LinkedIn. Du gibst die Richtung vor, wir setzen sie um. Deine Stimme, unsere Struktur.
 
-## Was Di-CoCo übernimmt
+## Was Di-CoCo im LinkedIn Management übernimmt
 
 **Vollständig. Verlässlich. Strategisch.**
 

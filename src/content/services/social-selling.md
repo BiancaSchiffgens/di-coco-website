@@ -5,7 +5,7 @@ slug: "social-selling"
 color: "orange"
 navLabel: "Social Selling"
 pageTitle: "Social Selling auf LinkedIn für B2B-Vertriebsteams | Di-CoCo"
-metaDescription: "Di-CoCo macht Vertriebsteams auf LinkedIn sichtbar, bevor der Kunde anfragt. Social Selling mit Strategie und Begleitung, getragen von der Führung."
+metaDescription: "Social Selling im B2B: Di-CoCo macht Vertriebsteams auf LinkedIn sichtbar, bevor der Kunde anfragt. Mit Strategie, Training und Begleitung."
 ueberzeile: "Social Selling"
 heroHeadline: "Das Social-Selling-Prinzip. Damit Kunden deinen Vertrieb kennen, bevor sie anfragen."
 heroSubline: "Di-CoCo macht Vertriebsteams auf LinkedIn zu Ansprechpartnern, die man kennt, bevor man sie braucht. Mit eigenen Themen und echtem Dialog statt Nachrichten von der Stange."
@@ -34,7 +34,7 @@ Deshalb gehört ein Teil dieses Budgets heute in digitale Kommunikation auf Link
 
 B2B-Käufer melden sich im Schnitt erst, wenn sie gut 60 Prozent ihres Entscheidungswegs hinter sich haben. 94 Prozent der Einkaufsgruppen haben dann schon eine Rangfolge ihrer Anbieter im Kopf (6sense Buyer Experience Report 2025). Und es entscheidet selten einer allein: Forrester zählt 2026 im Schnitt 13 interne Beteiligte und neun externe Einflussgeber pro Kaufentscheidung. Die meisten davon trifft dein Vertrieb nie. Auf LinkedIn lesen sie trotzdem mit.
 
-## Was Social Selling ist
+## Was Social Selling im B2B ist
 
 **Vertrieb, der mit Zuhören anfängt.**
 
