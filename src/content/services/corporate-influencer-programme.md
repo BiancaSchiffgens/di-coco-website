@@ -52,7 +52,7 @@ Der Grund ist einfach: Mitarbeitende orientieren sich an der Führung. Wenn die 
 
 **Unternehmen, die bereit sind, es wirklich zu tun.**
 
-Di-CoCo arbeitet mit Unternehmen aus Industrie, Technologie, Finanzdienstleistung, Beratung, Energie und weiteren Branchen. Branchenübergreifend, aber immer mit derselben Voraussetzung: Die Führungsebene ist dabei.
+Di-CoCo baut Corporate Influencer Programme für Unternehmen im DACH-Raum, also in Deutschland, Österreich und der Schweiz. Unsere Kunden kommen aus Industrie, Automotive, Medizintechnik, Energie, Telekommunikation und E-Commerce, aus Finanzdienstleistung, Versicherung und Kreditversicherung, aus der Beratung und aus Agenturen. Die Voraussetzung ist immer dieselbe: Die Führungsebene ist dabei.
 
 Die Unternehmen, die am meisten vom Programm profitieren, sind die, die vorher noch nie systematisch über Corporate Influencer nachgedacht haben. Der Aufbau dauert, die Wirkung hält.
 
