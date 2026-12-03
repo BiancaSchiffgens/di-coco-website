@@ -36,11 +36,11 @@ Was auf LinkedIn wirklich funktioniert und warum die meisten Führungskräfte da
 
 Neben Keynotes übernimmt Bianca Schiffgens auch Moderationen von Panels, Diskussionen und Unternehmensveranstaltungen. Ihr Stil: vorbereitet, präzise und mit dem richtigen Maß an Lockerheit, damit auch ernste Themen zugänglich bleiben.
 
-Unter anderem: Moderatorin Kick-Off Berufsorientierungswoche Stadtgymnasium Köln, Podiumsdiskussionen zu Kommunikation und Führung, LinkedIn Local Cologne.
+Unter anderem: Moderatorin Kick-Off Berufsorientierungswoche Stadtgymnasium Köln, Podiumsdiskussionen zu Kommunikation und Führung. Beim LinkedIn Local Cologne Netzwerk ist sie Gastgeberin und Moderatorin, mit vier bis fünf Netzwerktreffen im Jahr.
 
 ## Bisherige Events
 
-Unter anderem: Keynote Düsseldorf Messe (ca. 1.000 Teilnehmende), LinkedIn Local Cologne, FemaleNet Work Festival und weitere.
+Unter anderem: Keynote Düsseldorf Messe (ca. 1.000 Teilnehmende), LinkedIn Local Cologne Netzwerk, FemaleNet Work Festival und weitere.
 
 ## Formate und Längen
 
